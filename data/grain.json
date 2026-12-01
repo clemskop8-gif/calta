@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-11-30T16:44:49.093261+00:00",
+  "updatedAt": "2026-12-01T23:39:49.126478+00:00",
   "featured": {
     "crop": "Пшеница",
     "cropEn": "Wheat · CBOT",
-    "price": 246.85,
+    "price": 217.49,
     "currency": "USD",
     "unit": "т",
-    "changeAbs": 9.0,
-    "changePercent": 3.78,
-    "direction": "up",
+    "changeAbs": 29.36,
+    "changePercent": 11.89,
+    "direction": "down",
     "spark": [
-      159.3079408380954,
       155.1151385317461,
       157.39233125,
       169.2032881647058,
@@ -23,7 +22,8 @@
       199.6482875619048,
       228.73884495,
       237.8554019809524,
-      246.85180245
+      246.85180245,
+      217.4910908317
     ]
   },
   "secondary": [
@@ -32,9 +32,9 @@
       "unit": "т",
       "crop": "Кукуруза",
       "cropEn": "Corn",
-      "price": 236.92,
-      "changePercent": 7.05,
-      "direction": "up"
+      "price": 216.92,
+      "changePercent": 8.44,
+      "direction": "down"
     },
     {
       "currency": "USD",

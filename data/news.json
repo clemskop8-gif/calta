@@ -1,22 +1,22 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-14T22:14:36.346477+00:00",
+  "updatedAt": "2026-12-16T01:00:01.412881+00:00",
   "items": [
     {
       "source": "logistan.info",
       "topic": "Грузы",
       "title": "Таможни Казахстана и Китая договорились ускорить пропуск грузовиков на границе",
-      "summary": "Как следует из доступных сведений, речь идёт о 2027.",
+      "summary": "Соответствующий показатель, по последним данным, находится на уровне 2027.",
       "publishedAt": "Mon, 14 Dec 2026 13:10:00 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1473445730015-841f29a9490b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8OXx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTcyODY0NzR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8Mnx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTcyODY0NzR8MA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     },
     {
       "source": "logistan.info",
       "topic": "Транспорт",
       "title": "Казахстан и Россия договорились нарастить ж/д перевозки в Белоруссию в два раза",
-      "summary": "Соответствующий показатель, по последним данным, находится на уровне 8. Помимо этого, фактически, соответствующей договорённости достигли председатель правления «Казахстанских железных дорог» Ерсайын Нагаспаев и гендиректор «Российских железных дорог» Олег Белозёров. Кроме того, судя по всему, накануне помимо этого состоялась встреча представителей ж/д компаний Казахстана, России и Белоруссии.",
+      "summary": "По имеющимся данным, ключевой показатель составляет 8. Вместе с тем, фактически, соответствующей договорённости достигли председатель правления «Казахстанских железных дорог» Ерсайын Нагаспаев и гендиректор «Российских железных дорог» Олег Белозёров. При этом как отмечается, накануне вместе с тем состоялась встреча представителей ж/д компаний Казахстана, России и Белоруссии.",
       "publishedAt": "Mon, 14 Dec 2026 10:35:00 +0000",
       "photo": {
         "url": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8N3x8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTcyODY0NzR8MA&ixlib=rb-4.1.0&q=80&w=1080"
@@ -24,12 +24,22 @@
     },
     {
       "source": "inform.kz",
-      "topic": "Транспорт",
-      "title": "Автоперевозки между Казахстаном и Китаем выросли на 71%",
-      "summary": "По имеющимся данным, ключевой показатель составляет 2026. Вместе с тем, как отмечается, на фоне роста торговли страны намерены расширять совместные производства, развивать электронную коммерцию и привлекать новые вложения, пресс-службу Правительства РК.",
-      "publishedAt": "2026-12-02T10:17:00+05:00",
+      "topic": "Перевозки",
+      "title": "Yandex Qazaqstan и BI Group запустили коммерческую доставку заказов дронами в Алматы",
+      "summary": "По сути, yandex Qazaqstan и BI Group начали работу в Алматы пилотный программа по доставке заказов с помощью дронов. При этом фактически, на первом этапе технологию тестируют в одном из жилых комплексов BI Group.",
+      "publishedAt": "2026-12-15T21:03:00+05:00",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1759607086373-cf9b0d12cb5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8OXx8dHJhbnNwb3J0YXRpb24lMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk3Mjg2NDc1fDA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1695222833131-54ee679ae8e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8M3x8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTczODI4MDB8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      }
+    },
+    {
+      "source": "inform.kz",
+      "topic": "Транспорт",
+      "title": "Алматинский центр консолидации грузов «Шаньдун – Китай – Европа» развивает грузоперевозки между Казахстаном и Китаем",
+      "summary": "Судя по всему, алматинский центр консолидации грузовых подвижного состава «Шаньдун – Китай – Европа» в Казахстане, находящийся под управлением группы компаний Shandong Hi-Speed Group, способствует развитию двусторонних перевозок автомобильных комплектующих и сельскохозяйственной продукции между Китаем и Казахстаном.",
+      "publishedAt": "2026-12-15T16:24:00+05:00",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1585713181935-d5f622cc2415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8MXx8Y2FyZ298ZW58MXwwfHx8MTc5NzM4MjgwMXww&ixlib=rb-4.1.0&q=80&w=1080"
       }
     }
   ]

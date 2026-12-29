@@ -1,45 +1,35 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-28T14:01:56.881369+00:00",
+  "updatedAt": "2026-12-29T13:25:36.362497+00:00",
   "items": [
     {
       "source": "logistan.info",
-      "topic": "Транспорт",
-      "title": "Евразийский Логистический Парк договорился о сотрудничестве с Ecovice Logistics Kazakhstan",
-      "summary": "Как отмечается, на рынке Алматы появляется современное предложение в сегменте логистики полного цикла: от международной доставка и таможенного оформления до хранения, маркировки, комплектации заказов и доставки конечному потребителю — в рамках одного решения.",
-      "publishedAt": "Thu, 24 Dec 2026 10:39:10 +0000",
+      "topic": "Порты",
+      "title": "На востоке Казахстана открыли новый аэропорт",
+      "summary": "Фактически, речь идёт об аэропорте Зайсан. Кроме того, согласно приведённым цифрам, показатель достигает 2,2. По имеющимся данным, фактически, в ближайшее время из аэропорта запланировано организовать запуск регулярных субсидируемых рейсов в Астану и Алматы, а в перспективе — в Китай.",
+      "publishedAt": "Tue, 29 Dec 2026 12:08:30 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1759272840538-ae4b07214c71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8OXx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTg0NjY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8NXx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTg0NjY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     },
     {
       "source": "logistan.info",
       "topic": "Транспорт",
-      "title": "Китайская компания получила два заказа на предпроектные исследования для второй АЭС в Казахстане",
-      "summary": "Судя по всему, китайский Северо-Восточный институт проектирования электроэнергетики , входящий в состав корпорации China Energy Engineering Group , выиграл два конкурса на проведение предпроектных исследований в рамках атомного проекта в Казахстане.",
-      "publishedAt": "Thu, 24 Dec 2026 06:00:00 +0000",
+      "title": "В Казахстане планируют приобрести 150 вагонов-термосов RW Constructor",
+      "summary": "Судя по всему, фонд развития промышленности Казахстана поддержал инициатива по обновлению специализированного грузового парка. Помимо этого, по имеющимся данным, ключевой показатель составляет 150 вагонов. Вместе с тем, судя по всему, покупателя, механизм и объём финансирования в фонде не раскрыли — название компании.",
+      "publishedAt": "Tue, 29 Dec 2026 10:22:29 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1695222833131-54ee679ae8e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8M3x8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTg0NjY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1622112315570-4e3c745d6b2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8Nnx8dHJhaW4lMjBjYXJyaWFnZSUyMGNlbnRyYWwlMjBhc2lhfGVufDF8MHx8fDE3OTg1NTA3MzR8MA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     },
     {
       "source": "inform.kz",
       "topic": "Порты",
       "title": "Порты Актау и Курык: что Казахстан получает от Каспия и где еще есть потенциал для роста",
-      "summary": "Фактически, каспийские порты Казахстана наращивают инфраструктуру, при этом повышение пропускной способности само по себе еще не гарантирует экономической отдачи. При этом как отмечается, что сегодня дают стране морские порты Актау и Курык и какие возможности для бизнеса и промышленности открывает их дальнейшее совершенствование, разбирался аналитический обозреватель агентства.",
+      "summary": "Как отмечается, каспийские порты Казахстана наращивают инфраструктуру, вместе с тем повышение пропускной способности само по себе еще не гарантирует экономической отдачи. Кроме того, судя по всему, что сегодня дают стране морские порты Актау и Курык и какие возможности для бизнеса и промышленности открывает их дальнейшее совершенствование, разбирался аналитический обозреватель агентства.",
       "publishedAt": "2026-12-24T16:00:00+05:00",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1595587637401-83ff822bd63e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8OXx8cG9ydHxlbnwxfDB8fHwxNzk4NDY2NTE2fDA&ixlib=rb-4.1.0&q=80&w=1080"
-      }
-    },
-    {
-      "source": "inform.kz",
-      "topic": "Перевозки",
-      "title": "Yandex Qazaqstan и BI Group запустили коммерческую доставку заказов дронами в Алматы",
-      "summary": "Судя по всему, yandex Qazaqstan и BI Group начали работу в Алматы пилотный программа по доставке заказов с помощью дронов. Помимо этого, судя по всему, на первом этапе технологию тестируют в одном из жилых комплексов BI Group.",
-      "publishedAt": "2026-12-15T21:03:00+05:00",
-      "photo": {
-        "url": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8MXx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTg0NjY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1760441471231-79f080ccca49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM1MTM3fDB8MXxzZWFyY2h8Mnx8cG9ydCUyMGNlbnRyYWwlMjBhc2lhfGVufDF8MHx8fDE3OTg1NTA3MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     }
   ]
